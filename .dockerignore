@@ -1,0 +1,9 @@
+.git/
+*.md
+**/*_test.go
+/tmp/
+/out/
+*.json
+*.csv
+Dockerfile
+.dockerignore
